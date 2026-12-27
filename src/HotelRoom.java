@@ -46,7 +46,7 @@ public class HotelRoom {
 
 
 
-// Getters
+
 
     public int getId() {
 
@@ -96,7 +96,7 @@ public class HotelRoom {
 
 
 
-// Setters (id-ге setter жоқ!)
+
 
     public void setRoomNumber(String roomNumber) {
 
@@ -154,7 +154,7 @@ public class HotelRoom {
 
 
 
-// Behaviour methods (кемінде 3 мағыналы әдіс)
+
 
     public boolean book() {
 
