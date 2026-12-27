@@ -4,7 +4,7 @@ public class Main {
 
         HotelRoom r1 = new HotelRoom("101", "Standard", 15000, 2);
         HotelRoom r2 = new HotelRoom("102", "Suite", 35000, 4);
-        HotelRoom r3 = new HotelRoom("103", 12000); // this(...) конструкторы
+        HotelRoom r3 = new HotelRoom("103", 12000);
 
         hotel.add(r1);
         hotel.add(r2);
