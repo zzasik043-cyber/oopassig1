@@ -18,7 +18,6 @@ public class HotelRoom {
 
 
 
-// Негізгі конструктор (барлық өрістерді қабылдайды)
 
     public HotelRoom(String roomNumber, String type, double pricePerNight, int capacity) {
 
@@ -38,7 +37,6 @@ public class HotelRoom {
 
 
 
-// Екінші конструктор (this(...) арқылы біріншіні шақырады)
 
     public HotelRoom(String roomNumber, double pricePerNight) {
 
