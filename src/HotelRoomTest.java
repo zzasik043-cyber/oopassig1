@@ -13,7 +13,7 @@ public class HotelRoomTest {
         check("Normal: average price", hotel.averagePrice() == 15000.0);
 
 
-        HotelRoom minRoom = new HotelRoom("1", 1);
+        HotelRoom minRoom = new HotelRoom("1", "Standard", 1, 1);
         check("Boundary: capacity 1 and price 1 accepted", minRoom.getCapacity() == 1 && minRoom.getPricePerNight() == 1);
 
         Hotel emptyHotel = new Hotel(1);
