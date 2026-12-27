@@ -1,6 +1,6 @@
 public class HotelRoomTest {
     public static void main(String[] args) {
-        // 1. Normal cases
+
         HotelRoom r1 = new HotelRoom("201", "Double", 20000, 2);
         check("Normal: price saved", r1.getPricePerNight() == 20000);
         check("Normal: book available room", r1.book());
@@ -12,7 +12,7 @@ public class HotelRoomTest {
         hotel.add(r2);
         check("Normal: average price", hotel.averagePrice() == 15000.0);
 
-        // 2. Boundary cases
+
         HotelRoom minRoom = new HotelRoom("1", 1);
         check("Boundary: capacity 1 and price 1 accepted", minRoom.getCapacity() == 1 && minRoom.getPricePerNight() == 1);
 
@@ -21,7 +21,7 @@ public class HotelRoomTest {
 
         check("Boundary: full hotel rejects new room", !hotel.add(minRoom));
 
-        // 3. Invalid cases
+
         try {
             new HotelRoom("301", "VIP", 0, 2);
             check("Invalid: 0 price rejected", false);
