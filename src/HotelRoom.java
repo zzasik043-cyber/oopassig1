@@ -219,5 +219,3 @@ public class HotelRoom {
     }
 
 }
-
-```[cite: 1, 2, 3]

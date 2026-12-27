@@ -75,4 +75,3 @@ public class Hotel {
         }
     }
 }
-```[cite: 2]
